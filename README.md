@@ -18,7 +18,7 @@ I orchestrate AI agents that build and test software in parallel. Session Orches
 
 #### Farnu
 
-**Farnu** takes an idea to a secure, legally prepared project in your own GitHub, built with your own Claude Code or Codex subscription. You answer questions instead of writing prompts. Your project moves through safety levels from a playground to production, and the code is yours from the first commit. It packages the process above for people who don't write code. Farnu is in development. Follow along at [agenticbuilders.at](https://agenticbuilders.at).
+**Farnu** takes an idea to a secure, legally prepared project in your own GitHub, built with your own Claude Code or Codex subscription. You answer questions instead of writing prompts. Your project moves through safety levels from a playground to production, and the code is yours from the first commit. It packages the process above for people who don't write code. Farnu is in development and opens by invitation. To ask for access, write via [agenticbuilders.at/farnu](https://agenticbuilders.at/farnu).
 
 #### Recent releases
 
