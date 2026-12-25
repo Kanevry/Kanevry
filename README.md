@@ -23,11 +23,11 @@ I orchestrate AI agents that build and test software in parallel. Session Orches
 #### Recent releases
 
 <!-- recent-releases:start -->
+- [session-orchestrator v5.29.0](https://github.com/Kanevry/session-orchestrator/releases/tag/v5.29.0), 24 Dec 2026
 - [session-orchestrator v5.28.0](https://github.com/Kanevry/session-orchestrator/releases/tag/v5.28.0), 22 Dec 2026
 - [session-orchestrator v5.27.0](https://github.com/Kanevry/session-orchestrator/releases/tag/v5.27.0), 22 Dec 2026
 - [session-orchestrator v5.26.0](https://github.com/Kanevry/session-orchestrator/releases/tag/v5.26.0), 21 Dec 2026
 - [session-orchestrator v5.25.0](https://github.com/Kanevry/session-orchestrator/releases/tag/v5.25.0), 21 Dec 2026
-- [session-orchestrator v5.24.0](https://github.com/Kanevry/session-orchestrator/releases/tag/v5.24.0), 16 Dec 2026
 - [lead-session-orchestrator 0.6.0](https://www.npmjs.com/package/lead-session-orchestrator), 7 Dec 2026
 <!-- recent-releases:end -->
 
